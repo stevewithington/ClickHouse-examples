@@ -33,7 +33,7 @@ grpc-google-iam-v1==0.12.4
 grpcio==1.53.0
 grpcio-status==1.48.2
 hdfs==2.7.0
-httplib2==0.20.4
+httplib2==0.32.0
 idna==3.4
 lz4==4.3.2
 numpy==1.22.4
@@ -44,8 +44,8 @@ overrides==6.5.0
 packaging==21.3
 proto-plus==1.22.2
 protobuf==3.19.5
-pyarrow==9.0.0
-pyasn1==0.4.8
+pyarrow==25.0.0
+pyasn1==0.6.4
 pyasn1-modules==0.2.8
 pydot==1.4.2
 pymongo==3.13.0
